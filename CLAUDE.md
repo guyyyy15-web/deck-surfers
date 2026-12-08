@@ -2,7 +2,7 @@
 
 Hebrew RTL PWA for tracking small, harmless revenges, built for iPhone. Live at
 https://guyyyy15-web.github.io/deck-surfers/ (GitHub Pages, served from `main`).
-The repo is named `deck-surfers` for historical reasons; the old game lives in `game/`.
+The repo is named `deck-surfers` for historical reasons: it once held a game, which has since been removed.
 
 ## Where things live
 
@@ -25,7 +25,7 @@ js/identity.js  your cat + device keys (ECDSA/ECDH)  js/groups.js js/groups-ui.j
 js/images.js js/icons.js js/ideas.js
 server/       Cloudflare Worker + D1 migrations + API tests (wrangler dev)
 tests/        node --test unit tests                 scripts/     serve, smoke, sync-smoke, icons
-docs/         README screenshots, feature specs      game/        Deck Surfers (separate app)
+docs/         README screenshots, feature specs
 ```
 
 ## Before you start

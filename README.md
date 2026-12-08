@@ -61,7 +61,6 @@ js/db.js  js/images.js  js/icons.js  js/ideas.js
 server/               שרת הסנכרון (Cloudflare Worker + D1 + R2) והבדיקות שלו
 tests/                בדיקות יחידה (node --test)
 scripts/smoke.cjs     בדיקת קצה לקצה במסך אייפון 15 ואייפון SE, כולל אופליין
-game/                 Deck Surfers, המשחק שהיה כאן קודם
 ```
 
 ## הרצה ובדיקות
@@ -89,8 +88,3 @@ npm run deploy   # https://nekamot-sync.guyyyy15-web.workers.dev
   ותקרות נפח שלא מאפשרות חיוב.
 - **סודות:** אף מפתח לא נשמר בגיט. המפתחות של Cloudflare ו־Supabase שמורים רק בסביבת הפיתוח.
 - כללי העבודה המלאים: [`CLAUDE.md`](CLAUDE.md).
-
-## ומה עם Deck Surfers?
-
-המשחק עבר ל־[`game/`](game/) וממשיך לעבוד:
-https://guyyyy15-web.github.io/deck-surfers/game/

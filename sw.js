@@ -49,7 +49,7 @@ self.addEventListener('fetch', (e) => {
   const req = e.request
   const url = new URL(req.url)
   if (req.method !== 'GET' || url.origin !== location.origin) return
-  // Only this app's own files; other pages under the same path (like game/) are left alone.
+  // Only this app's own files; other pages under the same path (like chatzer/) are left alone.
   const rel = url.pathname.slice(SCOPE.length)
   if (rel !== '' && rel !== 'index.html' && !FILES.includes(rel)) return
   // Pages: the cached app shell (hash routes all live in index.html).

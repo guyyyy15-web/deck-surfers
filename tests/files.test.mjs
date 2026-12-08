@@ -30,7 +30,7 @@ test('cache version matches the app version', () => {
   assert.ok(sw.includes(`'nekamot-v${v}'`), 'bump VERSION in sw.js together with APP_VERSION')
 })
 
-test('the service worker leaves other pages under the same path alone (game/)', () => {
+test('the service worker leaves other pages under the same path alone (chatzer/)', () => {
   assert.match(sw, /if \(rel !== '' && rel !== 'index.html' && !FILES.includes\(rel\)\) return/)
   assert.match(sw, /nekamot:\$\{SCOPE\}/)
 })
